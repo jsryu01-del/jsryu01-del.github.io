@@ -8,3 +8,5 @@
 @media print{.site-header,.cv-button,.skip-link{display:none}.page-layout{display:block;padding:0}.profile{position:static;margin:0 0 25px}.profile-name{font-size:44px}.profile-name br{display:none}.profile-rule{display:none}.lab-name{margin-top:8px}body{font-size:11pt}.intro h1{font-size:26pt}.intro-copy{font-size:12pt}.intro-detail,.research-points{font-size:11pt}section:not(.intro){padding:18px 0}.publication,.education-item,.experience-item{break-inside:avoid}.publication{background:white}footer{margin-top:20px}}
 
 .article-link{display:inline-block;margin-top:17px;font-size:14px;font-weight:600;border-bottom:1px solid #8da5b7;padding-bottom:2px}.publication h3 a{text-decoration:underline;text-decoration-color:#b7c6d1;text-decoration-thickness:1px;text-underline-offset:4px}.publication h3 a:hover{text-decoration-color:currentColor}
+.publication+.publication{margin-top:20px}
+.site-header{flex-wrap:wrap;row-gap:14px}nav{flex-wrap:wrap;row-gap:8px}nav a{white-space:nowrap}
